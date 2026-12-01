@@ -1,8 +1,8 @@
 name = "guhs"
-filename = "guhs-1.11.4.jar"
+filename = "guhs-1.11.5.jar"
 side = "both"
 
 [download]
-url = "https://github.com/coecomber/guhs/releases/download/v1.11.4/guhs-1.11.4.jar"
+url = "https://github.com/coecomber/guhs/releases/download/v1.11.5/guhs-1.11.5.jar"
 hash-format = "sha256"
-hash = "8f9dd71d19eb994af20b3c759d556eb40153fdc92d0c8afde51a8d6ca5bd68d2"
+hash = "6ee2c8b26d00d63c7ae17a4e0c2e3a69b7480c5bbaa4e07184eb4d8fb96a401f"
