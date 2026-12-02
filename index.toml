@@ -57,7 +57,7 @@ metafile = true
 
 [[files]]
 file = "mods/guhs.pw.toml"
-hash = "d2269c7b34f3ce1b2a9435bd4d3edb5e9f27e3f815dcdabaa74d2449001da0b0"
+hash = "4d0e26444ce81c5f77ba5f48972ce19072967e35f984e25d491f355ee811cc75"
 metafile = true
 
 [[files]]

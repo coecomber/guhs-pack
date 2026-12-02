@@ -1,12 +1,12 @@
 name = "Guhs Pack"
 author = "Juiced"
-version = "1.11.5"
+version = "1.12.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f2bf7bd366760787b6955f350b91345de887001330de4f543670de9d1beaf583"
+hash = "57253523edc3756e12741aebeb5dd4384d4a2600c189eb2a5dd51fb298d05c97"
 
 [versions]
 minecraft = "26.1.2"
